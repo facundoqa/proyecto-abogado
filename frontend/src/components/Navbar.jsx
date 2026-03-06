@@ -12,10 +12,6 @@ const Navbar = () => {
             <div className="container nav-container">
                 <a href="/" className="logo">
                     <img src="/logo.jpg" alt="Praetorium Legal Advisors Logo" className="logo-img" />
-                    <div className="logo-text">
-                        <span className="brand-name">PRAETORIUM</span>
-                        <span className="brand-subtitle">LEGAL ADVISORS</span>
-                    </div>
                 </a>
                 <div className="nav-links">
                     <a href="#services">{t.services}</a>
