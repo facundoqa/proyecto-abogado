@@ -13,35 +13,33 @@ const WhyUs = () => {
                 <div className="section-header">
                     <h2>{t.title}</h2>
                     <p className="subtitle">{t.subtitle}</p>
+                    <div className="why-us-lead">
+                        <p>{t.intro1}</p>
+                        <p>{t.intro2}</p>
+                    </div>
                 </div>
 
                 <div className="why-us-content">
                     <div className="why-us-image-wrapper">
                         <img src="/conference_room.png" alt="Praetorium Legal Advisors Team" className="why-us-image" />
                     </div>
-                    <div className="why-us-text-wrapper">
-                        <div className="why-us-intro">
-                            <p>{t.intro1}</p>
-                            <p>{t.intro2}</p>
+                    <div className="features-grid">
+                        <div className="feature-item">
+                            <div className="feature-icon">🎓</div>
+                            <h4>{t.feat1Title}</h4>
+                            <p>{t.feat1Text}</p>
                         </div>
-                        <div className="features-grid">
-                            <div className="feature-item">
-                                <div className="feature-icon">🎓</div>
-                                <h4>{t.feat1Title}</h4>
-                                <p>{t.feat1Text}</p>
-                            </div>
 
-                            <div className="feature-item">
-                                <div className="feature-icon">🌍</div>
-                                <h4>{t.feat2Title}</h4>
-                                <p>{t.feat2Text}</p>
-                            </div>
+                        <div className="feature-item">
+                            <div className="feature-icon">🌍</div>
+                            <h4>{t.feat2Title}</h4>
+                            <p>{t.feat2Text}</p>
+                        </div>
 
-                            <div className="feature-item">
-                                <div className="feature-icon">🤝</div>
-                                <h4>{t.feat3Title}</h4>
-                                <p>{t.feat3Text}</p>
-                            </div>
+                        <div className="feature-item">
+                            <div className="feature-icon">🤝</div>
+                            <h4>{t.feat3Title}</h4>
+                            <p>{t.feat3Text}</p>
                         </div>
                     </div>
                 </div>

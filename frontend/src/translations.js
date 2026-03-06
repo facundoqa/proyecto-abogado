@@ -22,8 +22,8 @@ export const translations = {
         whyUs: {
             title: "Why Us",
             subtitle: "Our Differentiators",
-            intro1: "We are more than just attorneys; we are legal resource facilitators. With our diverse international backgrounds in the legal, corporate, and financial spheres, our purpose is clear: to deliver an efficient, 'one-stop' service that saves you time and eliminates standard hiring risks.",
-            intro2: "Our foundational strategy guarantees excellence. Leveraging Argentina's esteemed public university system, we tap into a continuous source of highly educated talent. We have developed rigorous, role-specific selection techniques to ensure every professional we recommend is a proven high-performer, tailored exactly to your firm's distinct needs.",
+            intro1: "Both founders are not only lawyers, but also, given their international, multicultural, and corporate experience, exceptional resource facilitators in a broad field of action. Our purpose is clear: to offer an efficient 'one-stop' comprehensive service that saves time and eliminates hiring risks.",
+            intro2: "Leveraging Argentina's prestigious free public university system, we tap into a diverse pool of highly educated individuals ready to enter the global market. We have developed rigorous selection techniques to individualize and select the best professionals for your firm.",
             feat1Title: "Elite University Talent",
             feat1Text: "We source exclusively from Argentina’s renowned university system, utilizing rigorous role-specific selection techniques to ensure excellence.",
             feat2Title: "Cross-Border Leadership",
@@ -72,8 +72,8 @@ export const translations = {
         whyUs: {
             title: "Por qué elegirnos",
             subtitle: "Nuestros Diferenciadores",
-            intro1: "Somos más que solo abogados; somos facilitadores de recursos legales. Con nuestra diversa experiencia internacional en el ámbito legal, corporativo y financiero, nuestro propósito es claro: ofrecer un servicio integral 'one-stop' eficiente que ahorra tiempo y elimina los riesgos típicos de contratación.",
-            intro2: "Nuestra estrategia técnica y humana garantiza la excelencia. Aprovechando el prestigioso sistema universitario de Argentina, accedemos a una fuente inagotable de talento superior. Hemos desarrollado rigurosas técnicas de selección para roles específicos con el fin de asegurar que cada profesional que recomendamos sea de alto rendimiento, ideal para las necesidades de su firma.",
+            intro1: "Ambos fundadores no son tan solo abogados, sino también, dada su experiencia internacional, multicultural y en el mundo corporativo y financiero, excelentes facilitadores de recursos en un amplio campo de acción. Nuestro propósito es claro: ofrecer un servicio integral 'one-stop' eficiente que ahorra tiempo y elimina los riesgos de contratación.",
+            intro2: "Aprovechando el prestigioso sistema universitario público y gratuito de Argentina, accedemos a una variedad de personas con alto nivel educativo listas para salir al mundo. Hemos desarrollado rigurosas técnicas de selección para individualizar y seleccionar a los mejores profesionales para su firma.",
             feat1Title: "Talento Universitario de Élite",
             feat1Text: "Seleccionamos a nuestros profesionales del prestigioso sistema universitario argentino, aplicando técnicas de filtrado rigurosas para roles específicos.",
             feat2Title: "Liderazgo Multicultural",
